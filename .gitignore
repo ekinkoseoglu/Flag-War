@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+*.tsbuildinfo
+
+# secrets - NEVER commit these
+.env
+.env.*
+!.env.example
+client_secret*.json
+*credentials*.json
+token*.json
+*.pem
+*.key
+
+# logs / OS / editor
+*.log
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+coverage/
